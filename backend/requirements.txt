@@ -1,0 +1,6 @@
+fastapi[standard]
+sqlalchemy
+pydantic
+edge-tts
+httpx
+pytest
